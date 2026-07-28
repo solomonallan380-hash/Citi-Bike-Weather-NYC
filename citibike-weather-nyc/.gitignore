@@ -1,0 +1,14 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# BigQuery / gcloud local credential files — never commit these
+*.json
+!package.json
+.env
+
+# Large local scratch exports (keep only the final curated CSV)
+data/*.tmp
+data/*_raw.csv
